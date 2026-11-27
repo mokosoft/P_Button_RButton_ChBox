@@ -1,0 +1,70 @@
+<resources>
+    <string name="app_name">Chips, Radio y CheckBox</string>
+    <string name="regresar">Regresar al menú</string>
+    <string name="ninguno">ninguno</string>
+
+    <!-- =========================================================
+         PANTALLA PRINCIPAL
+         ========================================================= -->
+    <string name="titulo_practica">Práctica de CheckButton, RadioButton y Chips</string>
+    <string name="subtitulo_practica">Material Design 3 y Material You · Elige un componente</string>
+    <string name="btn_chips">Chips</string>
+    <string name="btn_radio">RadioButton</string>
+    <string name="btn_checkbox">CheckBox</string>
+
+    <!-- =========================================================
+         CHIPS
+         ========================================================= -->
+    <string name="chips_filtro">Filtro · selección múltiple: ¿qué dominas?</string>
+    <string name="chip_java">Java</string>
+    <string name="chip_xml">XML</string>
+    <string name="chip_gradle">Gradle</string>
+    <string name="chip_sql">SQL</string>
+    <string name="chips_turno">Selección única obligatoria: turno</string>
+    <string name="chip_matutino">Matutino</string>
+    <string name="chip_vespertino">Vespertino</string>
+    <string name="chip_mixto">Mixto</string>
+    <string name="chips_entrada">Entrada: escribe una etiqueta</string>
+    <string name="btn_agregar">Agregar chip</string>
+    <string name="error_etiqueta">Escribe un texto antes de agregar</string>
+    <string name="chips_asistencia">Asistencia y sugerencias</string>
+    <string name="chip_asistencia">Agendar práctica</string>
+    <string name="chip_sug_android">Android</string>
+    <string name="chip_sug_material">Material You</string>
+    <string name="res_inicial">Interactúa con los chips para ver el resultado aquí.</string>
+    <string name="res_filtro">Filtros activos: %1$s</string>
+    <string name="res_turno">Turno elegido: %1$s</string>
+    <string name="res_agregada">Etiqueta agregada: %1$s</string>
+    <string name="res_quitada">Etiqueta eliminada: %1$s</string>
+    <string name="res_asistencia">Acción de asistencia: práctica agendada</string>
+    <string name="res_sugerencia">Sugerencia copiada al campo: %1$s</string>
+
+    <!-- =========================================================
+         RADIOBUTTON
+         ========================================================= -->
+    <string name="radio_pregunta">¿En qué modalidad tomas la clase?</string>
+    <string name="radio_presencial">Presencial</string>
+    <string name="radio_en_linea">En línea</string>
+    <string name="radio_hibrida">Híbrida</string>
+    <string name="radio_sabatina">Sabatina (sin cupo)</string>
+    <string name="radio_sin_seleccion">Sin modalidad seleccionada</string>
+    <string name="radio_seleccion">Modalidad seleccionada: %1$s</string>
+    <string name="radio_error">Elige una modalidad antes de confirmar</string>
+    <string name="radio_confirmada">Inscripción en modalidad %1$s</string>
+    <string name="btn_limpiar">Limpiar</string>
+    <string name="btn_confirmar">Confirmar</string>
+
+    <!-- =========================================================
+         CHECKBOX
+         ========================================================= -->
+    <string name="cb_pregunta">Temas que quieres reforzar</string>
+    <string name="cb_todos">Todos los temas</string>
+    <string name="cb_layouts">Layouts</string>
+    <string name="cb_componentes">Componentes Material</string>
+    <string name="cb_navegacion">Navegación entre Activities</string>
+    <string name="cb_contador">Temas seleccionados: %1$d de %2$d</string>
+    <string name="cb_reglamento">Acepto el reglamento del laboratorio</string>
+    <string name="cb_error">Debes aceptar el reglamento</string>
+    <string name="cb_inscrito">Inscripción registrada</string>
+    <string name="btn_inscribir">Inscribirme</string>
+</resources>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?attr/colorSurface"
+    android:orientation="vertical"
+    tools:context=".CheckBoxActivity">
+
+    <!-- =========================================================
+         11. BARRA SUPERIOR
+         ========================================================= -->
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/barraCheckBox"
+        android:layout_width="match_parent"
+        android:layout_height="?attr/actionBarSize"
+        app:navigationContentDescription="@string/regresar"
+        app:navigationIcon="?attr/homeAsUpIndicator"
+        app:title="@string/btn_checkbox" />
+
+    <!-- =========================================================
+         12. CASILLA PRINCIPAL Y TEMAS
+         ========================================================= -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/cb_pregunta"
+        android:textAppearance="?attr/textAppearanceTitleMedium" />
+
+    <CheckBox
+        android:id="@+id/cbTodos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/cb_todos" />
+
+    <CheckBox
+        android:id="@+id/cbLayouts"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:checked="true"
+        android:text="@string/cb_layouts" />
+
+    <CheckBox
+        android:id="@+id/cbComponentes"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:text="@string/cb_componentes" />
+
+    <CheckBox
+        android:id="@+id/cbNavegacion"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="48dp"
+        android:text="@string/cb_navegacion" />
+
+    <TextView
+        android:id="@+id/tvTemas"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_margin="16dp"
+        android:background="?attr/colorSecondaryContainer"
+        android:padding="12dp"
+        android:textAppearance="?attr/textAppearanceBodyMedium"
+        android:textColor="?attr/colorOnSecondaryContainer" />
+
+    <!-- =========================================================
+         13. REGLAMENTO Y VALIDACIÓN
+         ========================================================= -->
+    <CheckBox
+        android:id="@+id/cbReglamento"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/cb_reglamento"
+        app:errorAccessibilityLabel="@string/cb_error" />
+
+    <Button
+        android:id="@+id/btnInscribir"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="end"
+        android:layout_marginHorizontal="16dp"
+        android:text="@string/btn_inscribir" />
+</LinearLayout>

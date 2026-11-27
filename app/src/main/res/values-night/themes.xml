@@ -1,0 +1,7 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Variante para modo oscuro: mismos roles, valores oscuros del tema DayNight -->
+    <style name="Base.Theme.P_Chips_RButton_ChBox" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Iconos claros en la barra de estado sobre la superficie oscura -->
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

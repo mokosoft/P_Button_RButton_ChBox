@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Tema base: hereda de Material 3 (DayNight sin ActionBar). Los colores salen de los
+         roles del tema; DynamicColors (PracticaApp) los sustituye por la paleta del sistema. -->
+    <style name="Base.Theme.P_Chips_RButton_ChBox" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Iconos oscuros en la barra de estado sobre la superficie clara (edge-to-edge) -->
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.P_Chips_RButton_ChBox" parent="Base.Theme.P_Chips_RButton_ChBox" />
+</resources>
